@@ -1,0 +1,12 @@
+# Runtime state — NEVER commit / share. Contains cookies, auth tokens, captured
+# traffic, and full browser profiles.
+auth/
+profiles/
+real-chrome/
+sessions/
+__pycache__/
+*.pyc
+*.bak-*
+.DS_Store
+.idea/
+.vscode/

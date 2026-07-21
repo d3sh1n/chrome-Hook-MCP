@@ -1,0 +1,4 @@
+# chrome-hook MCP dependencies
+mcp>=1.0.0
+patchright>=1.61.0   # drop-in Playwright with CDP-layer anti-detection patches
+playwright>=1.40.0   # fallback driver if patchright is unavailable
