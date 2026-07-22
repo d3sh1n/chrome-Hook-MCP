@@ -42,7 +42,7 @@ from typing import Any, Optional
 from mcp.server.fastmcp import FastMCP
 
 # Prefer patchright: a drop-in Playwright with CDP-layer patches (Runtime.enable /
-# console leak, command flags) that defeat Cloudflare Turnstile detection which
+# console leak, command flags) that reduce bot-detection false positives which
 # plain JS stealth cannot. Falls back to stock playwright if unavailable.
 DRIVER = "patchright"
 try:

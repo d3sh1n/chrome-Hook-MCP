@@ -2,7 +2,10 @@
 
 A local [MCP](https://modelcontextprotocol.io) server that drives real Chromium
 browsers (Chrome / Brave) for **multi-account testing** and **full network capture**,
-with a proven path through strict **Cloudflare** protection.
+with a real-browser attach path for strict bot protection.
+
+See [CHANGELOG.md](./CHANGELOG.md) for recent behavior changes (optional proxy, no
+legacy auth seeds, public-doc hygiene).
 
 Built on **patchright** (a drop-in Playwright with CDP-layer anti-detection patches),
 falling back to stock Playwright when patchright is absent.
@@ -26,8 +29,9 @@ The stealth UA is derived from the installed browser's version and the host OS.
   never bleed across projects).
 - **Full capture** by default: every HTTP(S) request/response + WebSocket frame,
   streamed to `network.jsonl`, saved bodies, and an exportable HAR.
-- **Cloudflare-capable**: patchright driver + a real-browser *attach* mode (Plan A)
+- **Strict bot protection**: patchright driver + a real-browser *attach* mode (Plan A)
   that gets past managed challenges a cold automated browser can never solve.
+- **Optional proxy**: off by default; set `CHROME_HOOK_PROXY` or `proxy=` when needed.
 
 ---
 

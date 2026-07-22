@@ -7,6 +7,10 @@ sessions/
 __pycache__/
 *.pyc
 *.bak-*
+*.jsonl
+*.har
 .DS_Store
 .idea/
 .vscode/
+.env
+.env.*
